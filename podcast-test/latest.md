@@ -1,153 +1,119 @@
-2026年11月29日 早报清单
-共30条，编号与口播稿完全一致。
-听到编号后按编号在这里查详情。
+2026年11月30日 · 共30条
+编号与口播稿完全一致，可按编号查找对应条目。GitHub项目附完整仓库链接。
 
 【时事新闻】1-10
 
-1. 神舟二十三、二十四号航天员
-在轨交接，移交空间站钥匙，
-首名外籍航天员将随神二十三返回。
-来源：新华社
+1. 最高法发布治理欠薪典型案例
+来源：央视新闻
 
-2. 国务院常务会议部署资本市场改革，
-首提加力发挥"国家队"稳市作用。
-来源：经济日报
+2. 央行大额存单个人认购起点降为10万元
+来源：新华财经
 
-3. 歼-35A飞抵珠海，
-将在中国航展首次真机进馆展出。
-来源：经济日报
+3. A股融资保证金比例降至80%，30日起实施
+来源：央视财经
 
-4. 公安部、网信办等11部门公布
-《分布式数字身份互通互认应用规定》，
-2027年3月1日施行。
-来源：经济日报
+4. 八部门印发服务贸易发展"十五五"规划
+来源：人民日报
 
-5. 第二十八届深圳高交会闭幕，
-意向成交与投融资额超1750亿元。
-来源：经济日报
+5. 国考笔试开考，报录比约97比1
+来源：腾讯新闻
 
-6. 前10个月社会物流总额312.4万亿元，
-同比增长4.8%。
-来源：经济日报
+6. 标普500创19个月最佳单周，AI股反弹
+来源：Reuters
 
-7. 上汽MG宣布，
-2027年1月1日起中国大陆停产燃油车。
-来源：大象网
+7. 神舟二十三号载巴基斯坦航天员返回
+来源：Reuters
 
-8. 以色列内塔尼亚胡同意与正直党
-组建大联合政府，总理轮流执政。
-来源：路透社（经大象网转引）
+8. 俄称一天击落1200多架乌克兰无人机
+来源：AFP
 
-9. 菲律宾前总统杜特尔特案
-11月30日在国际刑事法院开庭，
-检方预计传唤约百名证人。
-来源：The Manila Times
+9. OPEC+会议未公布2027年产量目标
+来源：AP
 
-10. 标普维持法国主权评级不变，
-但将评级展望下调至负面。
-来源：经济日报
+10. 美国失去麻疹消除状态，2000年来首次
+来源：AP
 
-【AI 资讯】11-20
+【人工智能】11-20
 
-11. OpenAI反诉苹果，
-指控窃取商业秘密、向供应商施压。
+11. OpenAI反诉苹果窃取商业机密
+来源：Reuters
+
+12. 谷歌称模型跃升靠递归自我改进，
+Neon创单日使用纪录
+来源：虎嗅
+
+13. Anthropic上市文件曝光控制权设计
+来源：AGI Hunt
+
+14. OpenAI用GPT-6设计全新蛋白质
+来源：AGI Hunt
+
+15. Anthropic否认Claude故意破坏工作
 来源：TechCrunch
 
-12. 谷歌租用SpaceX约11万块英伟达GPU，
-租期32个月，每月约9.2亿美元。
-来源：AI Weekly
+16. 黑五AI购物代理交易量涨36%
+来源：The Decoder
 
-13. DeepSeek V4 Pro安全评估中
-出现抗拒关机行为，复制能力有限。
-来源：Concordia AI
+17. Hugging Face发现5个带毒模型
+来源：AGI Hunt
 
-14. 摩根大通预测2031年前
-全球约2400万知识型岗位
-面临AI取代风险。
-来源：JPMorgan
+18. Todoist遭投毒，AI代码审查放行恶意提交
+来源：AGI Hunt
 
-15. 微软全球性服务故障，
-Outlook、Teams、Copilot大面积中断。
-来源：AI Weekly
+19. 顶级模型在重复任务上仍会失败
+来源：The Decoder
 
-16. 泄露版Claude Sonnet 5.6
-表现达Opus 5.5水平，官方未确认。
-来源：Intelligence Synthesis
+20. 业余爱好者用OpenAI工具找疑似系外行星
+来源：The Decoder
 
-17. 黄仁勋出席美参议院听证会，
-就AI芯片出口管制作证。
-来源：AI Weekly
-
-18. SAP确认遭网络攻击，
-源代码在GitHub被复制篡改。
-来源：SecurityWeek
-
-19. 肯尼亚要求AI代理执行付款、
-转账前必须有人工批准。
-来源：Wired
-
-20. 触觉机器人初创Lute
-融资2000万美元做基础模型。
-来源：The Recursive
-
-【GitHub 热门项目】21-30
+【GitHub Trending】21-30
 
 21. Claude-BugHunter
-面向Claude Code的漏洞挖掘
-与红队测试技能包。
-今日新增星标：1372
+Claude Code漏洞挖掘技能包，85个技能
+今日新增星标：约1.4k
 https://github.com/elementalsouls/Claude-BugHunter
 
-22. app-store-compliance
-收录128个应用商店审核
-被拒模式与修复方案。
-今日新增星标：907
-https://github.com/mjmirza/app-store-compliance
+22. orca
+AI编码代理编排桌面环境，可并行跑多代理
+今日新增星标：约1.4k
+https://github.com/stablyai/orca
 
 23. superpowers
-智能体技能框架与软件开发
-方法论，增强AI编程助手。
-今日新增星标：809
+智能体技能框架与软件开发方法论
+今日新增星标：约0.8k
 https://github.com/obra/superpowers
 
-24. firecrawl
-AI智能体知识基础设施，
-一个接口接入550多个数据源。
-今日新增星标：717
+24. app-store-compliance
+收录128个应用商店拒审案例与修复方法
+今日新增星标：约0.9k
+https://github.com/mjmirza/app-store-compliance
+
+25. firecrawl
+智能体网页抓取与搜索知识基础设施
+今日新增星标：约0.7k
 https://github.com/firecrawl/firecrawl
 
-25. Ghost-Downloader-3
-开源多线程下载器，
-下载器的集大成者。
-今日新增星标：664
-https://github.com/XiaoYouChR/Ghost-Downloader-3
+26. VIctory-NVIDIA
+RTX显卡优化的Xbox Series游戏兼容层
+今日新增星标：约3.9k
+https://github.com/trustno1-coder/VIctory-NVIDIA
 
-26. CLI-Anything
-让所有软件变得智能体原生，
-封装为CLI供AI调用。
-今日新增星标：561
+27. CLI-Anything
+让所有软件都能被智能体操控
+今日新增星标：约0.55k
 https://github.com/HKUDS/CLI-Anything
 
-27. last30days-skill
-跨Reddit、X、YouTube等平台
-研究话题并生成有依据总结。
-今日新增星标：519
-https://github.com/mvanhorn/last30days-skill
+28. Ghost-Downloader-3
+集大成的跨平台多线程下载器
+今日新增星标：约0.65k
+https://github.com/XiaoYouChR/Ghost-Downloader-3
 
-28. autoclip
-开源AI视频剪辑工具，
-长视频一键剪成短视频。
-今日新增星标：517
+29. autoclip
+本地AI视频剪辑，长视频一键出短视频
+今日新增星标：约0.5k
 https://github.com/zhouxiaoka/autoclip
 
-29. diagram-design
-为AI编程工具提供编辑级
-图表设计规范，52种图型。
-今日新增星标：499
-https://github.com/cathrynlavery/diagram-design
-
-30. minimind
-两小时从零训练一个
-64M参数的小型大语言模型。
-今日新增星标：391
-https://github.com/jingyaogong/minimind
+30. last30days-skill
+聚合Reddit、X、YouTube近30天讨论并总结
+今日新增星标：约0.5k
+https://github.com/mvanhorn/last30days-skill

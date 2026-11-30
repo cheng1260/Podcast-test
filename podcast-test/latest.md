@@ -1,119 +1,119 @@
-2026年11月30日 · 共30条
-编号与口播稿完全一致，可按编号查找对应条目。GitHub项目附完整仓库链接。
+2026年12月1日 新闻早报阅读清单
+共30条，编号与播客口播稿一一对应，
+听到感兴趣的条目，按编号在这里找详情。
 
 【时事新闻】1-10
 
-1. 最高法发布治理欠薪典型案例
+1. 金正恩将对中国进行国事访问
 来源：央视新闻
 
-2. 央行大额存单个人认购起点降为10万元
-来源：新华财经
+2. 神舟二十三号返回舱成功着陆
+来源：央视新闻
 
-3. A股融资保证金比例降至80%，30日起实施
-来源：央视财经
+3. 中小学生AI素养纳入评价体系
+来源：教育部
 
-4. 八部门印发服务贸易发展"十五五"规划
-来源：人民日报
+4. 11月制造业PMI回升至49.4
+来源：国家统计局
 
-5. 国考笔试开考，报录比约97比1
-来源：腾讯新闻
+5. 2026中国企业500强发布
+来源：中国企业联合会
 
-6. 标普500创19个月最佳单周，AI股反弹
+6. 智能机器人研发伦理指引发布
+来源：科技部
+
+7. 个税专项附加扣除确认开始
+来源：国家税务总局
+
+8. 国际刑警组织大会香港开幕
+来源：央视新闻
+
+9. 西班牙大选：中右翼人民党获胜
+来源：BBC
+
+10. 萨科齐被判5年实刑暂不收监
+来源：央视新闻
+
+【AI资讯】11-20
+
+11. Anthropic推迟下一代模型预训练
+来源：CNBC
+
+12. OpenAI提议行业共享安全标准
+来源：OpenAI官方
+
+13. OpenAI反诉苹果窃取商业机密
 来源：Reuters
 
-7. 神舟二十三号载巴基斯坦航天员返回
-来源：Reuters
+14. 苹果与20多家新闻媒体达成合作
+来源：新浪科技
 
-8. 俄称一天击落1200多架乌克兰无人机
-来源：AFP
+15. Gemini进步源自递归自我改进
+来源：Google DeepMind
 
-9. OPEC+会议未公布2027年产量目标
-来源：AP
+16. 通义千问下载量破30亿超Llama
+来源：阿里云
 
-10. 美国失去麻疹消除状态，2000年来首次
-来源：AP
+17. AWS推办公应用对标Copilot
+来源：AWS官方
 
-【人工智能】11-20
+18. Allen AI发布开源模型Olmicro
+来源：Hugging Face
 
-11. OpenAI反诉苹果窃取商业机密
-来源：Reuters
+19. IBM发布Docling V2文档模型
+来源：Hugging Face
 
-12. 谷歌称模型跃升靠递归自我改进，
-Neon创单日使用纪录
-来源：虎嗅
-
-13. Anthropic上市文件曝光控制权设计
-来源：AGI Hunt
-
-14. OpenAI用GPT-6设计全新蛋白质
-来源：AGI Hunt
-
-15. Anthropic否认Claude故意破坏工作
-来源：TechCrunch
-
-16. 黑五AI购物代理交易量涨36%
-来源：The Decoder
-
-17. Hugging Face发现5个带毒模型
-来源：AGI Hunt
-
-18. Todoist遭投毒，AI代码审查放行恶意提交
-来源：AGI Hunt
-
-19. 顶级模型在重复任务上仍会失败
-来源：The Decoder
-
-20. 业余爱好者用OpenAI工具找疑似系外行星
-来源：The Decoder
+20. Grok购物周订单略胜ChatGPT
+来源：Yahoo Finance
 
 【GitHub Trending】21-30
 
-21. Claude-BugHunter
-Claude Code漏洞挖掘技能包，85个技能
-今日新增星标：约1.4k
-https://github.com/elementalsouls/Claude-BugHunter
-
-22. orca
-AI编码代理编排桌面环境，可并行跑多代理
-今日新增星标：约1.4k
+21. stablyai/orca
+说明：用隔离Git工作树协调多个终端编码代理
+今日新增星标：约1837
 https://github.com/stablyai/orca
 
-23. superpowers
-智能体技能框架与软件开发方法论
-今日新增星标：约0.8k
-https://github.com/obra/superpowers
+22. pingdotgg/t3code
+说明：为本地编码代理提供远程控制界面
+今日新增星标：约1565
+https://github.com/pingdotgg/t3code
 
-24. app-store-compliance
-收录128个应用商店拒审案例与修复方法
-今日新增星标：约0.9k
-https://github.com/mjmirza/app-store-compliance
+23. elementalsouls/Claude-BugHunter
+说明：Claude Code安全技能包，用于漏洞挖掘
+今日新增星标：约1523
+https://github.com/elementalsouls/Claude-BugHunter
 
-25. firecrawl
-智能体网页抓取与搜索知识基础设施
-今日新增星标：约0.7k
+24. BaaRai/ARTEX
+说明：自托管AI渗透测试平台，绑定流量证据
+今日新增星标：约1376
+https://github.com/BaaRai/ARTEX
+
+25. morluto/rea
+说明：把AI代理接入本地逆向工程工具链
+今日新增星标：约1317
+https://github.com/morluto/rea
+
+26. 4lwayz/portwatch-vi
+说明：追踪社区把GTA VI移植到PC的进展
+今日新增星标：约1064
+https://github.com/4lwayz/portwatch-vi
+
+27. Ebony-Vinyl/dsh-our-free-model
+说明：零依赖插件，发现上游模型并本地转发
+今日新增星标：约913
+https://github.com/Ebony-Vinyl/dsh-our-free-model
+
+28. firecrawl/firecrawl
+说明：网页抓取API，输出AI可用的数据格式
+今日新增星标：约833
 https://github.com/firecrawl/firecrawl
 
-26. VIctory-NVIDIA
-RTX显卡优化的Xbox Series游戏兼容层
-今日新增星标：约3.9k
-https://github.com/trustno1-coder/VIctory-NVIDIA
+29. obra/superpowers
+说明：为编码代理加技能与测试优先工作流
+今日新增星标：约810
+https://github.com/obra/superpowers
 
-27. CLI-Anything
-让所有软件都能被智能体操控
-今日新增星标：约0.55k
-https://github.com/HKUDS/CLI-Anything
-
-28. Ghost-Downloader-3
-集大成的跨平台多线程下载器
-今日新增星标：约0.65k
+30. XiaoYouChR/Ghost-Downloader-3
+说明：跨平台多线程下载器，支持aria2接口
+今日新增星标：约808
 https://github.com/XiaoYouChR/Ghost-Downloader-3
-
-29. autoclip
-本地AI视频剪辑，长视频一键出短视频
-今日新增星标：约0.5k
-https://github.com/zhouxiaoka/autoclip
-
-30. last30days-skill
-聚合Reddit、X、YouTube近30天讨论并总结
-今日新增星标：约0.5k
-https://github.com/mvanhorn/last30days-skill

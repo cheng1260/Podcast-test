@@ -1,119 +1,138 @@
-2026年12月1日 新闻早报阅读清单
-共30条，编号与播客口播稿一一对应，
-听到感兴趣的条目，按编号在这里找详情。
+12月2日早报 · 阅读清单
+共30条，编号与口播稿完全一致
+按编号对照收听，GitHub 条目附仓库链接
 
 【时事新闻】1-10
 
 1. 金正恩将对中国进行国事访问
-来源：央视新闻
+来源：新华社
 
 2. 神舟二十三号返回舱成功着陆
-来源：央视新闻
+首次中外航天员联合飞行完成
+来源：新华社
 
-3. 中小学生AI素养纳入评价体系
-来源：教育部
+3. 跨境赌博防治条例公布
+明年1月1日起施行
+来源：新华社
 
-4. 11月制造业PMI回升至49.4
+4. 11月制造业PMI为49.4
+比上月回升0.1个百分点
 来源：国家统计局
 
-5. 2026中国企业500强发布
+5. 对部分腿式机器人实施出口管制
+12月29日起正式实施
+来源：商务部、海关总署
+
+6. 2026中国企业500强发布
+营收合计110.48万亿元
 来源：中国企业联合会
 
-6. 智能机器人研发伦理指引发布
-来源：科技部
+7. 三项资本市场新规施行
+严打违规减持
+来源：央广财经
 
-7. 个税专项附加扣除确认开始
-来源：国家税务总局
-
-8. 国际刑警组织大会香港开幕
-来源：央视新闻
-
-9. 西班牙大选：中右翼人民党获胜
-来源：BBC
-
-10. 萨科齐被判5年实刑暂不收监
-来源：央视新闻
-
-【AI资讯】11-20
-
-11. Anthropic推迟下一代模型预训练
-来源：CNBC
-
-12. OpenAI提议行业共享安全标准
-来源：OpenAI官方
-
-13. OpenAI反诉苹果窃取商业机密
+8. 爱沙尼亚关闭对俄边境
+跨境家庭被迫分隔两地
 来源：Reuters
 
-14. 苹果与20多家新闻媒体达成合作
-来源：新浪科技
+9. 杜特尔特国际刑事法院受审
+当庭表示不认罪
+来源：Reuters
 
-15. Gemini进步源自递归自我改进
-来源：Google DeepMind
+10. 西班牙政局生变
+桑切斯辞去社会党领袖
+来源：Reuters
 
-16. 通义千问下载量破30亿超Llama
-来源：阿里云
+【人工智能】11-20
 
-17. AWS推办公应用对标Copilot
-来源：AWS官方
+11. Anthropic推迟下一代模型预训练
+延至明年1月，百名工程师转安全岗
+来源：Anthropic、Reuters
 
-18. Allen AI发布开源模型Olmicro
-来源：Hugging Face
+12. Anthropic提议给AI自我改进设限
+建议设60至90天等待期
+来源：Anthropic
 
-19. IBM发布Docling V2文档模型
-来源：Hugging Face
+13. OpenAI提议限制超级智能
+过能力阈值须先证明安全
+来源：OpenAI
 
-20. Grok购物周订单略胜ChatGPT
-来源：Yahoo Finance
+14. Anthropic澄清未破解加密
+格密码研究被过度解读
+来源：Anthropic、Reuters
 
-【GitHub Trending】21-30
+15. DeepMind披露递归自我改进进展
+Gemini连发四版，代码75%由智能体写
+来源：Financial Times
 
-21. stablyai/orca
-说明：用隔离Git工作树协调多个终端编码代理
-今日新增星标：约1837
-https://github.com/stablyai/orca
+16. 谷歌允许保留历史退出AI训练
+回应隐私批评
+来源：Google
 
-22. pingdotgg/t3code
-说明：为本地编码代理提供远程控制界面
-今日新增星标：约1565
-https://github.com/pingdotgg/t3code
+17. DeepSeek开源昇腾推理代码
+已承接线上大流量
+来源：DeepSeek
 
-23. elementalsouls/Claude-BugHunter
-说明：Claude Code安全技能包，用于漏洞挖掘
-今日新增星标：约1523
+18. ChatGPT聊天与工作额度合并
+GPT-6.2耗额最多快40%
+来源：OpenAI
+
+19. Mistral发布万亿参数大模型
+Mistral Large 4
+来源：Mistral AI
+
+20. 苹果签约21家新闻机构
+Siri答时事将引用AP、BBC等
+来源：Apple
+
+【GitHub热门】21-30
+
+21. Claude-BugHunter
+Claude Code漏洞挖掘技能包，含85个技能与600多个披露报告模式
+今日新增星标：1590
 https://github.com/elementalsouls/Claude-BugHunter
 
-24. BaaRai/ARTEX
-说明：自托管AI渗透测试平台，绑定流量证据
-今日新增星标：约1376
-https://github.com/BaaRai/ARTEX
-
-25. morluto/rea
-说明：把AI代理接入本地逆向工程工具链
-今日新增星标：约1317
-https://github.com/morluto/rea
-
-26. 4lwayz/portwatch-vi
-说明：追踪社区把GTA VI移植到PC的进展
-今日新增星标：约1064
-https://github.com/4lwayz/portwatch-vi
-
-27. Ebony-Vinyl/dsh-our-free-model
-说明：零依赖插件，发现上游模型并本地转发
-今日新增星标：约913
-https://github.com/Ebony-Vinyl/dsh-our-free-model
-
-28. firecrawl/firecrawl
-说明：网页抓取API，输出AI可用的数据格式
-今日新增星标：约833
-https://github.com/firecrawl/firecrawl
-
-29. obra/superpowers
-说明：为编码代理加技能与测试优先工作流
-今日新增星标：约810
+22. superpowers
+可组合的编程智能体技能包与开发方法论
+今日新增星标：1020
 https://github.com/obra/superpowers
 
-30. XiaoYouChR/Ghost-Downloader-3
-说明：跨平台多线程下载器，支持aria2接口
-今日新增星标：约808
+23. CLI-Anything
+让所有软件原生支持智能体操作
+今日新增星标：617
+https://github.com/HKUDS/CLI-Anything
+
+24. minimind
+两小时从零训练一个64M小模型
+今日新增星标：696
+https://github.com/jingyaogong/minimind
+
+25. firecrawl
+网页转干净文本，连接AI与互联网的基础设施
+今日新增星标：814
+https://github.com/firecrawl/firecrawl
+
+26. diagram-design
+52种图表类型的编辑级设计技能
+今日新增星标：893
+https://github.com/cathrynlavery/diagram-design
+
+27. last30days-skill
+跨平台并行调研并合成带引用的简报
+今日新增星标：754
+https://github.com/mvanhorn/last30days-skill
+
+28. Ghost-Downloader-3
+跨平台下载管理器，支持BT与流媒体
+今日新增星标：826
 https://github.com/XiaoYouChR/Ghost-Downloader-3
+
+29. autoclip
+开源AI长视频剪辑工具，本地运行零订阅
+今日新增星标：796
+https://github.com/zhouxiaoka/autoclip
+
+30. AFFiNE
+开源知识库，笔记白板表格三合一
+今日新增星标：489
+https://github.com/toeverything/AFFiNE

@@ -1,119 +1,131 @@
-12月4日新闻简报 · 阅读清单
-共30条，编号与口播稿一致，可按编号对照查找。
-GitHub项目在对应条目下附仓库链接。
+12月5日每日早报 · 播客阅读清单
+共30条，编号与口播稿一一对应，按编号查找即可。
 
 【时事新闻】1-10
 
-1. 央行将完善AI企业融资支持体系
-来源：新华社
+1. 韩国前总统尹锡悦二审获刑23年
+来源：央视新闻 / 路透社
 
-2. 民政部启动助扶万家专项行动
-来源：新华社
+2. 黄仁勋参议院受质询，英伟达股价跌近9%
+来源：CNBC / 腾讯财经
 
-3. 国资委新建九个创新联合体
-来源：国资委官网
+3. 经合组织上调2026全球增速至3.2%
+来源：经合组织 / 央视新闻
 
-4. 前10月服务进出口增长8.7%
-来源：商务部
-
-5. 珠海航展直二十T首次亮相
-来源：央视新闻
-
-6. 港交所研究增设早晚交易时段
-来源：香港交易所
-
-7. 美联储加息预期升温，比特币大跌
+4. 英法否认网传领导人通话，俄召见大使
 来源：路透社
 
-8. 欧盟收紧对俄公民签证政策
-来源：新华社
+5. 伊朗称愿与美国对话，海峡油轮触雷
+来源：路透社
 
-9. 韩国前第一夫人终审获刑五年
-来源：美联社
-
-10. 张展硕破世界纪录夺金
+6. 拉加德将出任世界经济论坛主席
 来源：央视新闻
+
+7. 证监会内幕交易处罚规则征求意见
+来源：中国证监会 / 央视新闻
+
+8. 三件中国流失文物从法国追回
+来源：新华社 / 南方日报
+
+9. 全球首艘六风帆滚装船上海交付
+来源：央视新闻
+
+10. 古巴谴责飞机侵犯领空撒传单
+来源：路透社
 
 【人工智能】11-20
 
-11. OpenAI推出GPT-6.2 Cyber
-来源：OpenAI官方
+11. Anthropic 发布科研工作台 Claude Science
+来源：Anthropic 官方
 
-12. 谷歌发布Gemini 4 Live语音模型
-来源：The Verge
+12. 谷歌 Gemini 4 Neon 接入搜索 AI 模式
+来源：谷歌官方 / 观点网
 
-13. Claude登上Apple Watch
-来源：Anthropic
+13. 高盛预计2028年AI基建支出达2万亿美元
+来源：高盛 / 腾讯科技
 
-14. Claude首次支持本地机房部署
-来源：TechCrunch
+14. OpenAI 向加州政府免费提供企业版
+来源：OpenAI 官方博客
 
-15. 谷歌发布医疗模型MedGemma 2
-来源：谷歌官方
+15. OpenAI 200亿美元融资未完成，科技股抛售
+来源：卫报 / Hacker News
 
-16. 黄仁勋就芯片流向作证
-来源：路透社
+16. Cognition 融资30亿美元，估值780亿
+来源：Latent Space / TechCrunch
 
-17. Cognition融资30亿美元
-来源：路透社
+17. 国内首例汉语脑机接口临床试验成功
+来源：腾讯科技早报
 
-18. Baseten完成30亿美元G轮
-来源：TechCrunch
+18. 中科大量子纠错取得关键突破
+来源：腾讯科技早报
 
-19. 八巨头支持后量子密码迁移
-来源：路透社
+19. 谷歌发布医疗模型 MedGemma 2
+来源：谷歌官方 / eWeek
 
-20. AI助理Dots下放Plus用户
-来源：OpenAI官方
+20. OpenAI 说明如何测量模型对齐
+来源：OpenAI 官方博客
 
-【GitHub热门项目】21-30
+【GitHub 热门项目】21-30
 
-21. Claude-BugHunter
-Claude Code安全技能包，覆盖漏洞测试
-今日新增星标：1418
+21. stablyai 的 orca，多智能体编排工具，
+让多个编码代理并行跑在独立工作区。
+本周新增星标：14192
+https://github.com/stablyai/orca
+来源：GitHub Trending
+
+22. elementalsouls 的 Claude-BugHunter，
+Claude Code 安全测试技能包，85个技能。
+本周新增星标：10237
 https://github.com/elementalsouls/Claude-BugHunter
+来源：GitHub Trending
 
-22. firecrawl
-把网页文档转成Markdown供AI使用
-今日新增星标：969
-https://github.com/firecrawl/firecrawl
-
-23. superpowers
-可组合的编程Agent技能包
-今日新增星标：906
+23. obra 的 superpowers，可组合技能构成
+的完整软件开发方法论。
+本周新增星标：6302
 https://github.com/obra/superpowers
+来源：GitHub Trending
 
-24. Ghost-Downloader-3
-跨平台多协议下载管理器
-今日新增星标：834
-https://github.com/XiaoYouChR/Ghost-Downloader-3
+24. BaaRai 的 ARTEX，自托管多智能体
+渗透测试平台，自主执行并保留证据。
+本周新增星标：8877
+https://github.com/BaaRai/ARTEX
+来源：GitHub Trending
 
-25. diagram-design
-自然语言生成单文件SVG图表
-今日新增星标：761
+25. cathrynlavery 的 diagram-design，
+54种图表模板，单个网页文件直接用。
+本周新增星标：4878
 https://github.com/cathrynlavery/diagram-design
+来源：GitHub Trending
 
-26. autoclip
-长视频自动剪成多平台短视频
-今日新增星标：702
+26. zhouxiaoka 的 autoclip，开源视频
+剪辑工具，本地AI剪片带MCP服务。
+本周新增星标：4778
 https://github.com/zhouxiaoka/autoclip
+来源：GitHub Trending
 
-27. last30days-skill
-让AI并行检索多来源合成简报
-今日新增星标：687
+27. mvanhorn 的 last30days-skill，
+让智能体搜索近30天网络口碑，
+覆盖15个以上来源。
+本周新增星标：4623
 https://github.com/mvanhorn/last30days-skill
+来源：GitHub Trending
 
-28. CLI-Anything
-给图形软件生成命令行封装
-今日新增星标：588
+28. HKUDS 的 CLI-Anything，
+让所有软件变成智能体原生，
+提供命令行工具商店。
+本周新增星标：4253
 https://github.com/HKUDS/CLI-Anything
+来源：GitHub Trending
 
-29. minimind
-从零训练小型语言模型全流程
-今日新增星标：512
-https://github.com/jingyaogong/minimind
+29. toeverything 的 AFFiNE，开源知识库，
+可理解为 Notion 加白板的替代品。
+本周新增星标：3284
+https://github.com/toeverything/AFFiNE
+来源：GitHub Trending
 
-30. stitch-skills
-代码与设计稿互相转换的技能包
-今日新增星标：493
+30. google-labs-code 的 stitch-skills，
+谷歌 Stitch 官方智能体技能库，
+遵循开放标准。
+本周新增星标：2852
 https://github.com/google-labs-code/stitch-skills
+来源：GitHub Trending

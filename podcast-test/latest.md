@@ -1,131 +1,119 @@
-12月5日每日早报 · 播客阅读清单
-共30条，编号与口播稿一一对应，按编号查找即可。
+2026年12月6日 早报清单
+共30条，编号与口播稿一致。
+听完可按编号在此查找详情。
 
 【时事新闻】1-10
 
-1. 韩国前总统尹锡悦二审获刑23年
-来源：央视新闻 / 路透社
-
-2. 黄仁勋参议院受质询，英伟达股价跌近9%
-来源：CNBC / 腾讯财经
-
-3. 经合组织上调2026全球增速至3.2%
-来源：经合组织 / 央视新闻
-
-4. 英法否认网传领导人通话，俄召见大使
-来源：路透社
-
-5. 伊朗称愿与美国对话，海峡油轮触雷
-来源：路透社
-
-6. 拉加德将出任世界经济论坛主席
+1. 天问二号首次完成小行星采样
 来源：央视新闻
 
-7. 证监会内幕交易处罚规则征求意见
-来源：中国证监会 / 央视新闻
-
-8. 三件中国流失文物从法国追回
-来源：新华社 / 南方日报
-
-9. 全球首艘六风帆滚装船上海交付
+2. CR450动车组完成设计定型
 来源：央视新闻
 
-10. 古巴谴责飞机侵犯领空撒传单
+3. 福建隧道车辆起火26人遇难
+来源：央视新闻
+
+4. 美国11月非农就业意外减少
+来源：华尔街见闻
+
+5. 英伟达推迟提交季报股价大跌
 来源：路透社
 
-【人工智能】11-20
+6. 比特币跌破4.8万美元
+来源：华尔街见闻
 
-11. Anthropic 发布科研工作台 Claude Science
-来源：Anthropic 官方
+7. 特斯拉FSD在中国大陆推送
+来源：华尔街见闻
 
-12. 谷歌 Gemini 4 Neon 接入搜索 AI 模式
-来源：谷歌官方 / 观点网
+8. 美军F16在霍尔木兹海峡坠毁
+来源：路透社
 
-13. 高盛预计2028年AI基建支出达2万亿美元
-来源：高盛 / 腾讯科技
+9. 巴基斯坦金矿遇袭5人死亡
+来源：路透社
 
-14. OpenAI 向加州政府免费提供企业版
-来源：OpenAI 官方博客
+10. 俄军大规模打击乌克兰多地
+来源：路透社
 
-15. OpenAI 200亿美元融资未完成，科技股抛售
-来源：卫报 / Hacker News
+【AI资讯】11-20
 
-16. Cognition 融资30亿美元，估值780亿
-来源：Latent Space / TechCrunch
+11. 阿里开源Qwen4-35B-A3B
+来源：思否AI日报
 
-17. 国内首例汉语脑机接口临床试验成功
-来源：腾讯科技早报
+12. OpenAI年化营收约500亿美元
+来源：华尔街见闻
 
-18. 中科大量子纠错取得关键突破
-来源：腾讯科技早报
+13. 大厂加速向后量子加密迁移
+来源：路透社
 
-19. 谷歌发布医疗模型 MedGemma 2
-来源：谷歌官方 / eWeek
+14. Anthropic公开预训练损失曲线
+来源：Kakarot AI日报
 
-20. OpenAI 说明如何测量模型对齐
-来源：OpenAI 官方博客
+15. 谷歌搜索推送Gemini 4 Neon
+来源：Kakarot AI日报
 
-【GitHub 热门项目】21-30
+16. 谷歌发布医疗模型MedGemma 2
+来源：钛媒体
 
-21. stablyai 的 orca，多智能体编排工具，
-让多个编码代理并行跑在独立工作区。
-本周新增星标：14192
-https://github.com/stablyai/orca
-来源：GitHub Trending
+17. FLUX 3.1三秒生成百万像素图
+来源：思否AI日报
 
-22. elementalsouls 的 Claude-BugHunter，
-Claude Code 安全测试技能包，85个技能。
-本周新增星标：10237
-https://github.com/elementalsouls/Claude-BugHunter
-来源：GitHub Trending
+18. 台积电追加1000亿美元投资
+来源：路透社
 
-23. obra 的 superpowers，可组合技能构成
-的完整软件开发方法论。
-本周新增星标：6302
-https://github.com/obra/superpowers
-来源：GitHub Trending
+19. Cognition融资超30亿美元
+来源：思否AI日报
 
-24. BaaRai 的 ARTEX，自托管多智能体
-渗透测试平台，自主执行并保留证据。
-本周新增星标：8877
-https://github.com/BaaRai/ARTEX
-来源：GitHub Trending
+20. OpenAI广告年化收入30亿美元
+来源：Kakarot AI日报
 
-25. cathrynlavery 的 diagram-design，
-54种图表模板，单个网页文件直接用。
-本周新增星标：4878
-https://github.com/cathrynlavery/diagram-design
-来源：GitHub Trending
+【GitHub热门】21-30
 
-26. zhouxiaoka 的 autoclip，开源视频
-剪辑工具，本地AI剪片带MCP服务。
-本周新增星标：4778
-https://github.com/zhouxiaoka/autoclip
-来源：GitHub Trending
+21. awesome-design-md
+AI编码代理可用的设计系统合集
+今日新增：约1700星
+https://github.com/VoltAgent/awesome-design-md
 
-27. mvanhorn 的 last30days-skill，
-让智能体搜索近30天网络口碑，
-覆盖15个以上来源。
-本周新增星标：4623
-https://github.com/mvanhorn/last30days-skill
-来源：GitHub Trending
+22. skills
+Matt Pocock的AI代理技能合集
+今日新增：约1100星
+https://github.com/mattpocock/skills
 
-28. HKUDS 的 CLI-Anything，
-让所有软件变成智能体原生，
-提供命令行工具商店。
-本周新增星标：4253
-https://github.com/HKUDS/CLI-Anything
-来源：GitHub Trending
+23. openui
+生成式UI开放标准
+今日新增：约970星
+https://github.com/thesysdev/openui
 
-29. toeverything 的 AFFiNE，开源知识库，
-可理解为 Notion 加白板的替代品。
-本周新增星标：3284
-https://github.com/toeverything/AFFiNE
-来源：GitHub Trending
+24. Strata
+消费级硬件一键跑大模型
+今日新增：约790星
+https://github.com/Niko1221/Strata
 
-30. google-labs-code 的 stitch-skills，
-谷歌 Stitch 官方智能体技能库，
-遵循开放标准。
-本周新增星标：2852
-https://github.com/google-labs-code/stitch-skills
-来源：GitHub Trending
+25. infisical
+开源密钥与机密管理平台
+今日新增：约500星
+https://github.com/Infisical/infisical
+
+26. free-claude-code
+免费用Claude Code等编程代理
+今日新增：约390星
+https://github.com/Alishahryar1/free-claude-code
+
+27. chrome-devtools-mcp
+给编码代理用的Chrome调试工具
+今日新增：约350星
+https://github.com/ChromeDevTools/chrome-devtools-mcp
+
+28. bitcoin
+比特币核心客户端代码仓库
+今日新增：约310星
+https://github.com/bitcoin/bitcoin
+
+29. cursor/plugins
+Cursor插件规范与官方插件
+今日新增：约280星
+https://github.com/cursor/plugins
+
+30. unsloth
+本地运行和训练大模型的界面
+今日新增：约180星
+https://github.com/unslothai/unsloth

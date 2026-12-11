@@ -1,129 +1,118 @@
-12月11日新闻简报阅读清单
-共30条，编号与口播稿完全一致
-请按编号查找，对照收听
+12月12日早报 · 共30条
+编号与口播稿一致，按编号查找
 
 【时事新闻】1-10
 
 1. 中央经济工作会议在京举行
+来源：新华社
+
+2. 习近平赴美出席G20峰会
 来源：央视新闻
 
-2. 美联储加息二十五个基点
-来源：路透社
-
-3. 以色列新政府上台
-来源：美联社
-
-4. 汽车出口首破一千万辆
+3. 国务院常务会议部署经济工作
 来源：央视新闻
 
-5. 中国入世二十五周年
+4. 普京同意俄乌节日停火
+来源：路透社
+
+5. 欧盟就第22轮对俄制裁达成一致
+来源：央广网
+
+6. 以色列新总理埃森科特就职
+来源：路透社
+
+7. 入世25年中国经济总量增11倍
 来源：央视新闻
 
-6. 欧盟推贸易保护措施
-来源：路透社
-
-7. 普京称对华关系是优先方向
-来源：路透社
-
-8. 日本拟提高安保经费
+8. 中国汽车出口首破千万辆
 来源：央视新闻
 
 9. 崇太长江隧道贯通
 来源：央视新闻
 
-10. 韩国最高法院院长被弹劾
-来源：央视新闻
+10. 日本五年防卫费超66万亿日元
+来源：路透社
 
 【人工智能】11-20
 
-11. 谷歌发布Gemini Minis
-来源：TechCrunch
-
-12. 黄仁勋年薪降至一美元
-来源：TechCrunch
-
-13. 深度求索或两千五百亿估值上市
-来源：路透社
-
-14. OpenAI公布能耗研究
+11. OpenAI发布GPT-6.3旗舰模型
 来源：OpenAI官网
 
-15. Anthropic上线异步工具调用
-来源：Anthropic官方
+12. Anthropic开放Claude Duet
+来源：Anthropic
 
-16. Meta的Muse接入商业平台
-来源：TechCrunch
+13. 阿莫迪获时代年度人物
+来源：路透社
 
-17. 英国调查Meta的AI入口
-来源：英国CMA
+14. Anthropic上调AI风险评级
+来源：路透社
 
-18. Midjourney第九版发布
-来源：AI TOP100
+15. 谷歌三星智能眼镜正式发售
+来源：谷歌官方
 
-19. 昆仑万维发布SkyAudio
-来源：思否
+16. 谷歌升级SynthID检测
+来源：谷歌官方
 
-20. Exa融资五亿美元
-来源：TechCrunch
+17. OpenAI发布冷冻电镜基准
+来源：OpenAI官网
+
+18. Ai2与谷歌云公布新Olmo模型
+来源：Ai2官方
+
+19. 小米发布7000亿参数模型论文
+来源：arXiv
+
+20. OpenAI扩充上市筹备团队
+来源：商业内幕
 
 【GitHub热门项目】21-30
 
-21. hindsight
-来源：GitHub Trending
-说明：会持续学习的智能体记忆系统
-今日新增星标：两千二百三十六
-https://github.com/hindsightai/hindsight
-
-22. magnitude
-来源：GitHub Trending
-说明：把模型分散到显卡内存硬盘的推理引擎
-今日新增星标：一千七百五十
-https://github.com/magnitudedev/magnitude
-
-23. ai-money-maker-handbook
-来源：GitHub Trending
-说明：用人工智能做副业赚钱的指南
-今日新增星标：一千一百九十三
-https://github.com/XiaomingX/ai-money-maker-handbook
-
-24. locally-uncensored
-来源：GitHub Trending
-说明：本地一体化人工智能桌面工作室
-今日新增星标：一千零九十四
-https://github.com/PurpleDoubleD/locally-uncensored
-
-25. gpui
-来源：GitHub Trending
-说明：Rust编写的图形处理器加速界面框架
-今日新增星标：九百一十八
-https://github.com/zed-industries/gpui
-
-26. LangBot
-来源：GitHub Trending
-说明：接入聊天软件的人工智能体框架
-今日新增星标：八百四十五
+21. LangBot
+简介：让AI在聊天软件里干活的工作流框架
+今日新增星标：1555
 https://github.com/langbot-app/LangBot
 
-27. context-mode
-来源：GitHub Trending
-说明：把工具输出移出编程助手上下文的插件
-今日新增星标：四百三十八
-https://github.com/mksglu/context-mode
+22. ai-money-maker-handbook
+简介：用AI做副业赚钱的指南合集
+今日新增星标：1312
+https://github.com/XiaomingX/ai-money-maker-handbook
 
-28. hermes-agent
-来源：GitHub Trending
-说明：随使用不断进化的人工智能体
-今日新增星标：三百七十六
-https://github.com/NousResearch/hermes-agent
+23. hindsight
+简介：会自主学习的智能体记忆系统
+今日新增星标：1288
+https://github.com/hindsightai/hindsight
 
-29. worldmonitor
-来源：GitHub Trending
-说明：开源全球实时情报仪表盘
-今日新增星标：三百五十七
+24. gpui
+简介：Rust编写的GPU加速界面框架
+今日新增星标：1078
+https://github.com/zed-industries/gpui
+
+25. worldmonitor
+简介：开源全球实时情报仪表盘
+今日新增星标：673
 https://github.com/koala73/worldmonitor
 
-30. elasticsearch
-来源：GitHub Trending
-说明：免费开源的分布式搜索引擎
-今日新增星标：二百三十三
-https://github.com/elastic/elasticsearch
+26. ponytail
+简介：让AI像资深开发者一样少写代码
+今日新增星标：645
+https://github.com/DietrichGebert/ponytail
+
+27. xtool
+简介：跨平台Xcode替代品，构建iOS应用
+今日新增星标：531
+https://github.com/xtool-org/xtool
+
+28. context-mode
+简介：把工具输出挡在对话上下文之外的插件
+今日新增星标：469
+https://github.com/mksglu/context-mode
+
+29. security-audit-skill
+简介：多阶段安全审计的智能体技能
+今日新增星标：453
+https://github.com/cloudflare/security-audit-skill
+
+30. minimax-code
+简介：成本受限下保持智能的编码智能体
+今日新增星标：413
+https://github.com/MiniMax-AI/minimax-code

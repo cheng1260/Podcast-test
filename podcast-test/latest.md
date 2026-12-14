@@ -1,128 +1,129 @@
-12月14日新闻简报
-共30条，编号与口播稿一致，可按编号查找详查。
+12月15日每日早报阅读清单
+全期共30条，编号与口播稿一致
+可按编号查找对应内容
 
 【时事新闻】1-10
 
-1. 中央经济工作会议定调明年经济
+1. 习近平出席G20峰会并讲话
 来源：新华社
 
-2. 塞尔维亚军工厂爆炸致13人死亡
+2. 甘肃会宁发生5.8级地震
+来源：央视新闻
+
+3. 特朗普主持G20峰会
 来源：路透社
 
-3. 特朗普签拨款法案避免政府停摆
-来源：路透社
+4. 小汽车等五类消费税调整
+来源：财政部
 
-4. 财政部明年发行超长期特别国债
-来源：新华财经
-
-5. 加拿大与印度达成重大贸易协议
-来源：路透社
-
-6. G20峰会前泽连斯基呼吁勿忘俄军袭击
-来源：中央社
-
-7. 医保个账可买商业健康险
+5. 中央财办详解经济工作会议
 来源：新华社
 
-8. 八国外长谴责以色列空袭加沙
-来源：央视新闻
+6. 央行开展九千亿逆回购
+来源：中国人民银行
 
-9. 霍尔木兹海峡已有五艘油轮爆炸
-来源：央视新闻
+7. 塞尔维亚弹药厂爆炸
+来源：路透社
 
-10. 今天是南京大屠杀死难者国家公祭日
-来源：央视新闻
+8. 商务部回应美方出口管制
+来源：商务部
+
+9. 俄罗斯宣布圣诞期间停火
+来源：路透社
+
+10. meta多款应用全球宕机
+来源：路透社
 
 【人工智能】11-20
 
-11. OpenAI发布新旗舰GPT-6.3 Astra
-来源：The Verge
+11. OpenAI发布GPT-6.3新模型
+来源：OpenAI官方博客
 
-12. 谷歌发布图像模型Nano Banana 3
-来源：谷歌
+12. OpenAI公开数学手稿
+来源：The Latent Daily
 
-13. Claude Duet结束预览全球开放
-来源：Anthropic
+13. 谷歌发布两款语音转写模型
+来源：Google官方博客
 
-14. 英伟达微软OpenAI组建智能体联盟
-来源：腾讯新闻
+14. 谷歌发布AlphaFold新模型
+来源：MarkTechPost
 
-15. OpenAI被曝营收明显放缓
+15. Anthropic称模型均可发布
+来源：CBS 60分钟
+
+16. OpenAI估值反弹至1.4万亿
+来源：路透社
+
+17. TechCrunch：营收放缓
 来源：TechCrunch
 
-16. 谷歌暂停与数据标注商Mercor合作
-来源：TechCrunch
+18. 韩国推出免费国产AI服务
+来源：路透社
 
-17. AI加密能力引发监管收紧
-来源：TechCrunch
+19. 澳总理呼吁人类掌控AI
+来源：路透社
 
-18. DeepSeek计划明年提交上市申请
-来源：腾讯新闻
+20. 英央行行长谈AI信任
+来源：路透社
 
-19. Exa完成五亿美元D轮融资
-来源：TechCrunch
+【GitHub热门】21-30
 
-20. xAI推出Grok独立iPhone应用
-来源：The Verge
-
-【GitHub热门项目】21-30
-
-21. ponytail
-来源：GitHub
-说明：让AI智能体像最懒的资深工程师一样思考
-今日新增星标：1323
-https://github.com/DietrichGebert/ponytail
+21. hyperframes
+来源：GitHub Trending
+开源AI视频编辑器，网页脚本可渲染视频
+今日新增星标：1923颗
+https://github.com/heygen-com/hyperframes
 
 22. context-mode
-来源：GitHub
-说明：本地插件，把工具输出隔离出编码上下文
-今日新增星标：1067
+来源：GitHub Trending
+本地插件，把工具输出移出编程上下文
+今日新增星标：1524颗
 https://github.com/mksglu/context-mode
 
-23. security-audit-skill
-来源：GitHub
-说明：Cloudflare出品的多阶段代码安全审计技能
-今日新增星标：835
-https://github.com/cloudflare/security-audit-skill
-
-24. worldmonitor
-来源：GitHub
-说明：开源实时全球情报仪表盘与接口服务
-今日新增星标：606
-https://github.com/koala73/worldmonitor
-
-25. hermes-agent
-来源：GitHub
-说明：一个会随使用不断成长的开源智能体
-今日新增星标：579
-https://github.com/NousResearch/hermes-agent
-
-26. libredesk
-来源：GitHub
-说明：单文件自托管的开源客服系统
-今日新增星标：247
+23. libredesk
+来源：GitHub Trending
+开源自助客服系统，单一程序可运行
+今日新增星标：773颗
 https://github.com/abhinavxd/libredesk
 
-27. llmfit
-来源：GitHub
-说明：一条命令找到本机硬件能跑的大模型
-今日新增星标：193
-https://github.com/AlexsJones/llmfit
+24. hermes-agent
+来源：GitHub Trending
+能随用户共同成长的智能体项目
+今日新增星标：676颗
+https://github.com/NousResearch/hermes-agent
 
-28. shannon
-来源：GitHub
-说明：分析源码并执行真实利用的AI渗透测试工具
-今日新增星标：78
+25. shannon
+来源：GitHub Trending
+面向网页接口的人工智能渗透测试工具
+今日新增星标：672颗
 https://github.com/KeygraphHQ/shannon
 
-29. Kronos
-来源：GitHub
-说明：面向金融市场语言的基础模型
-今日新增星标：65
-https://github.com/shiyu-coder/Kronos
+26. llmfit
+来源：GitHub Trending
+一条命令查出设备能运行哪些模型
+今日新增星标：553颗
+https://github.com/AlexsJones/llmfit
 
-30. blackbird
-来源：GitHub
-说明：按用户名和邮箱搜索社交账号的开源情报工具
-今日新增星标：61
-https://github.com/antoniaci/blackbird
+27. free-claude-code
+来源：GitHub Trending
+免费使用多种人工智能编程工具
+今日新增星标：500颗
+https://github.com/Alishahryar1/free-claude-code
+
+28. scrcpy
+来源：GitHub Trending
+安卓设备投屏控制工具
+今日新增星标：310颗
+https://github.com/Genymobile/scrcpy
+
+29. skills
+来源：GitHub Trending
+面向编程助手codex的技能目录
+今日新增星标：185颗
+https://github.com/openai/skills
+
+30. horizon
+来源：GitHub Trending
+用rust重写的我的世界游戏服务器
+今日新增星标：131颗
+https://github.com/horizon-rust/horizon

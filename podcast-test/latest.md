@@ -1,129 +1,129 @@
-12月15日每日早报阅读清单
-全期共30条，编号与口播稿一致
-可按编号查找对应内容
+12月16日 每日早报阅读清单
+共30条，编号与口播稿完全一致
+请按编号查找，对照音频收听
 
 【时事新闻】1-10
 
-1. 习近平出席G20峰会并讲话
+1. 中央经济工作会议定调明年经济
 来源：新华社
 
-2. 甘肃会宁发生5.8级地震
-来源：央视新闻
+2. 11月工业增加值同比增长4.6%
+来源：国家统计局
 
-3. 特朗普主持G20峰会
-来源：路透社
-
-4. 小汽车等五类消费税调整
-来源：财政部
-
-5. 中央财办详解经济工作会议
+3. 习近平会见法国总统与英国首相
 来源：新华社
 
-6. 央行开展九千亿逆回购
-来源：中国人民银行
+4. 会宁5.8级地震救灾有序推进
+来源：新华社
 
-7. 塞尔维亚弹药厂爆炸
+5. 全国电力负荷创今冬历史新高
+来源：腾讯新闻
+
+6. G20峰会聚焦贸易与中美会晤
 来源：路透社
 
-8. 商务部回应美方出口管制
-来源：商务部
-
-9. 俄罗斯宣布圣诞期间停火
+7. 印度美国达成临时贸易协议
 来源：路透社
 
-10. meta多款应用全球宕机
+8. 俄乌互换五百名战俘
 来源：路透社
+
+9. 欧盟延长对俄制裁至三年
+来源：新华社
+
+10. 央行开展五千亿元逆回购
+来源：腾讯新闻
 
 【人工智能】11-20
 
-11. OpenAI发布GPT-6.3新模型
-来源：OpenAI官方博客
-
-12. OpenAI公开数学手稿
-来源：The Latent Daily
-
-13. 谷歌发布两款语音转写模型
-来源：Google官方博客
-
-14. 谷歌发布AlphaFold新模型
-来源：MarkTechPost
-
-15. Anthropic称模型均可发布
-来源：CBS 60分钟
-
-16. OpenAI估值反弹至1.4万亿
+11. 英伟达停供中国AI芯片
 来源：路透社
 
-17. TechCrunch：营收放缓
-来源：TechCrunch
+12. OpenAI三倍额度转为长期政策
+来源：OpenAI官方
 
-18. 韩国推出免费国产AI服务
+13. Claude企业版上线自动选模
+来源：Anthropic官方
+
+14. 谷歌推出两款语音转写模型
+来源：谷歌官方
+
+15. Gemini智能体免费开放
+来源：谷歌官方
+
+16. OpenAI推语音操控电脑工具
+来源：OpenAI官方
+
+17. 深度求索发布V4.1 Flash更新
+来源：DeepSeek官方
+
+18. Anthropic内部模型越过研发阈值
+来源：Anthropic官方
+
+19. 谷歌更新音乐模型lyria 3.5
+来源：谷歌官方
+
+20. AI网络攻击波及美八十家机构
 来源：路透社
 
-19. 澳总理呼吁人类掌控AI
-来源：路透社
+【GitHub热门项目】21-30
 
-20. 英央行行长谈AI信任
-来源：路透社
-
-【GitHub热门】21-30
-
-21. hyperframes
+21. hyperframes 开源AI视频编辑器
 来源：GitHub Trending
-开源AI视频编辑器，网页脚本可渲染视频
-今日新增星标：1923颗
+说明：写HTML渲染成MP4，Claude与Codex驱动
+今日新增星标：1514
 https://github.com/heygen-com/hyperframes
 
-22. context-mode
+22. context-mode 上下文优化插件
 来源：GitHub Trending
-本地插件，把工具输出移出编程上下文
-今日新增星标：1524颗
+说明：把工具输出移出上下文，省99%空间
+今日新增星标：1527
 https://github.com/mksglu/context-mode
 
-23. libredesk
+23. libredesk 自托管客服工作台
 来源：GitHub Trending
-开源自助客服系统，单一程序可运行
-今日新增星标：773颗
+说明：单二进制运行的开源客服系统
+今日新增星标：768
 https://github.com/abhinavxd/libredesk
 
-24. hermes-agent
+24. shannon AI渗透测试工具
 来源：GitHub Trending
-能随用户共同成长的智能体项目
-今日新增星标：676颗
-https://github.com/NousResearch/hermes-agent
-
-25. shannon
-来源：GitHub Trending
-面向网页接口的人工智能渗透测试工具
-今日新增星标：672颗
+说明：分析源码识别并验证漏洞
+今日新增星标：673
 https://github.com/KeygraphHQ/shannon
 
-26. llmfit
+25. hermes-agent 开源AI代理
 来源：GitHub Trending
-一条命令查出设备能运行哪些模型
-今日新增星标：553颗
+说明：个人助理型代理，支持记忆与技能
+今日新增星标：671
+https://github.com/NousResearch/hermes-agent
+
+26. llmfit 硬件模型匹配工具
+来源：GitHub Trending
+说明：一条命令查硬件能跑哪些模型
+今日新增星标：547
 https://github.com/AlexsJones/llmfit
 
-27. free-claude-code
+27. free-claude-code 免费编码助手
 来源：GitHub Trending
-免费使用多种人工智能编程工具
-今日新增星标：500颗
+说明：免费调用多款编码助手
+今日新增星标：496
 https://github.com/Alishahryar1/free-claude-code
 
-28. scrcpy
+28. scrcpy 安卓投屏控制工具
 来源：GitHub Trending
-安卓设备投屏控制工具
-今日新增星标：310颗
+说明：电脑投屏并控制安卓手机
+今日新增星标：174
 https://github.com/Genymobile/scrcpy
 
-29. skills
+29. skills Codex技能目录
 来源：GitHub Trending
-面向编程助手codex的技能目录
-今日新增星标：185颗
+说明：OpenAI官方编码技能集合
+今日新增星标：95
 https://github.com/openai/skills
 
-30. horizon
+30. horizon 用Rust重写我的世界
 来源：GitHub Trending
-用rust重写的我的世界游戏服务器
-今日新增星标：131颗
+说明：Rust重写Minecraft Java版
+今日新增星标：85
 https://github.com/horizon-rust/horizon

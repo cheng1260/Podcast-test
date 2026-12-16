@@ -1,129 +1,129 @@
-12月16日 每日早报阅读清单
+12月17日 每日早报阅读清单
 共30条，编号与口播稿完全一致
 请按编号查找，对照音频收听
 
 【时事新闻】1-10
 
-1. 中央经济工作会议定调明年经济
-来源：新华社
+1. 习近平结束G20峰会返京
+来源：央视新闻
 
-2. 11月工业增加值同比增长4.6%
-来源：国家统计局
+2. 以军误击联合国维和设施
+来源：央视新闻
 
-3. 习近平会见法国总统与英国首相
-来源：新华社
-
-4. 会宁5.8级地震救灾有序推进
-来源：新华社
-
-5. 全国电力负荷创今冬历史新高
-来源：腾讯新闻
-
-6. G20峰会聚焦贸易与中美会晤
+3. 俄乌连续两日交换千名战俘
 来源：路透社
 
-7. 印度美国达成临时贸易协议
+4. 四艘油轮在霍尔木兹海峡爆炸
+来源：央视新闻
+
+5. 泽连斯基称愿为和平辞职
 来源：路透社
 
-8. 俄乌互换五百名战俘
+6. 欧盟与印度签署自贸协定
 来源：路透社
 
-9. 欧盟延长对俄制裁至三年
-来源：新华社
+7. 古特雷斯卸任前最后记者会
+来源：央视新闻
 
-10. 央行开展五千亿元逆回购
-来源：腾讯新闻
+8. 意大利立法限制未成年人社媒
+来源：央视新闻
+
+9. 印度煤矿爆炸遇难升至18人
+来源：路透社
+
+10. 厦金将共用翔安机场
+来源：央视新闻
 
 【人工智能】11-20
 
-11. 英伟达停供中国AI芯片
+11. 美四州联合起诉AI巨头
 来源：路透社
 
-12. OpenAI三倍额度转为长期政策
-来源：OpenAI官方
+12. 谷歌付10亿美元达成和解
+来源：路透社
 
-13. Claude企业版上线自动选模
+13. Anthropic洽谈170亿美元融资
+来源：路透社
+
+14. OpenAI推语音操控电脑工具
+来源：The Verge
+
+15. 谷歌发布网络安全防御模型
+来源：谷歌官方博客
+
+16. 三星德州投资升至1330亿美元
+来源：CNBC
+
+17. Anthropic与Arm合作
 来源：Anthropic官方
 
-14. 谷歌推出两款语音转写模型
-来源：谷歌官方
+18. Goodfire完成两亿美元融资
+来源：AI Weekly
 
-15. Gemini智能体免费开放
-来源：谷歌官方
+19. Replit收购编码工具Cline
+来源：AI Weekly
 
-16. OpenAI推语音操控电脑工具
-来源：OpenAI官方
-
-17. 深度求索发布V4.1 Flash更新
-来源：DeepSeek官方
-
-18. Anthropic内部模型越过研发阈值
-来源：Anthropic官方
-
-19. 谷歌更新音乐模型lyria 3.5
-来源：谷歌官方
-
-20. AI网络攻击波及美八十家机构
+20. 特斯拉申请加州无人驾驶许可
 来源：路透社
 
 【GitHub热门项目】21-30
 
-21. hyperframes 开源AI视频编辑器
+21. Decepticon 红队黑客智能体
 来源：GitHub Trending
-说明：写HTML渲染成MP4，Claude与Codex驱动
-今日新增星标：1514
+说明：自主渗透测试，助安全团队找漏洞
+今日新增星标：2615
+https://github.com/BitterSecurity/Decepticon
+
+22. hyperframes 开源AI视频编辑器
+来源：GitHub Trending
+说明：写HTML渲染成视频，可用Claude驱动
+今日新增星标：2126
 https://github.com/heygen-com/hyperframes
 
-22. context-mode 上下文优化插件
+23. skills 工程师实用技能集
 来源：GitHub Trending
-说明：把工具输出移出上下文，省99%空间
-今日新增星标：1527
-https://github.com/mksglu/context-mode
+说明：整理日常开发技能配置便于复用
+今日新增星标：1313
+https://github.com/mattpocock/skills
 
-23. libredesk 自托管客服工作台
+24. horizon 用Rust重写我的世界
 来源：GitHub Trending
-说明：单二进制运行的开源客服系统
-今日新增星标：768
-https://github.com/abhinavxd/libredesk
-
-24. shannon AI渗透测试工具
-来源：GitHub Trending
-说明：分析源码识别并验证漏洞
-今日新增星标：673
-https://github.com/KeygraphHQ/shannon
-
-25. hermes-agent 开源AI代理
-来源：GitHub Trending
-说明：个人助理型代理，支持记忆与技能
-今日新增星标：671
-https://github.com/NousResearch/hermes-agent
-
-26. llmfit 硬件模型匹配工具
-来源：GitHub Trending
-说明：一条命令查硬件能跑哪些模型
-今日新增星标：547
-https://github.com/AlexsJones/llmfit
-
-27. free-claude-code 免费编码助手
-来源：GitHub Trending
-说明：免费调用多款编码助手
-今日新增星标：496
-https://github.com/Alishahryar1/free-claude-code
-
-28. scrcpy 安卓投屏控制工具
-来源：GitHub Trending
-说明：电脑投屏并控制安卓手机
-今日新增星标：174
-https://github.com/Genymobile/scrcpy
-
-29. skills Codex技能目录
-来源：GitHub Trending
-说明：OpenAI官方编码技能集合
-今日新增星标：95
-https://github.com/openai/skills
-
-30. horizon 用Rust重写我的世界
-来源：GitHub Trending
-说明：Rust重写Minecraft Java版
-今日新增星标：85
+说明：Rust打造高性能游戏客户端
+今日新增星标：1040
 https://github.com/horizon-rust/horizon
+
+25. claude-code-best-practice
+来源：GitHub Trending
+说明：从氛围编程到智能体工程实践
+今日新增星标：899
+https://github.com/shanraisshan/claude-code-best-practice
+
+26. rusty-teams Teams原生客户端
+来源：GitHub Trending
+说明：Rust编写，启动快占用低
+今日新增星标：830
+https://github.com/danieldaeschle/rusty-teams
+
+27. plugins OpenAI官方插件项目
+来源：GitHub Trending
+说明：让ChatGPT连接外部服务
+今日新增星标：621
+https://github.com/openai/plugins
+
+28. passenger 开源集成开发环境
+来源：GitHub Trending
+说明：跨平台，内置调试与代码分析
+今日新增星标：521
+https://github.com/Zaneris/passenger
+
+29. production-agentic-rag-course
+来源：GitHub Trending
+说明：生产级智能体检索增强生成课程
+今日新增星标：170
+https://github.com/jamwithai/production-agentic-rag-course
+
+30. fiber Go语言网页框架
+来源：GitHub Trending
+说明：受Express启发，高性能简洁
+今日新增星标：124
+https://github.com/gofiber/fiber

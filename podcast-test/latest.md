@@ -1,129 +1,129 @@
-12月17日 每日早报阅读清单
-共30条，编号与口播稿完全一致
-请按编号查找，对照音频收听
+12月18日 新闻简报
+共30条，编号与播客口播稿完全一致，从1到30。
+请按编号在播客中对照查找。
 
 【时事新闻】1-10
 
-1. 习近平结束G20峰会返京
-来源：央视新闻
+1. 中央经济工作会议定调明年经济
+来源：经济日报
 
-2. 以军误击联合国维和设施
-来源：央视新闻
-
-3. 俄乌连续两日交换千名战俘
+2. 美众议院推翻爱泼斯坦法案否决
 来源：路透社
 
-4. 四艘油轮在霍尔木兹海峡爆炸
-来源：央视新闻
+3. 海南自贸港封关一年成绩亮眼
+来源：经济日报
 
-5. 泽连斯基称愿为和平辞职
+4. 欧盟对TikTok开出19亿欧元罚单
 来源：路透社
 
-6. 欧盟与印度签署自贸协定
+5. 美参议院质询英伟达芯片走私
 来源：路透社
 
-7. 古特雷斯卸任前最后记者会
-来源：央视新闻
+6. 甘肃会宁灾区首批群众入住板房
+来源：新华社
 
-8. 意大利立法限制未成年人社媒
-来源：央视新闻
-
-9. 印度煤矿爆炸遇难升至18人
+7. 英国首相拟废除上议院设参议院
 来源：路透社
 
-10. 厦金将共用翔安机场
-来源：央视新闻
+8. 印度煤矿爆炸死亡人数升至36人
+来源：路透社
+
+9. 台积电确认在得州投资226亿美元
+来源：路透社
+
+10. 前11月高技术制造业增长15%
+来源：人民日报
 
 【人工智能】11-20
 
-11. 美四州联合起诉AI巨头
-来源：路透社
+11. 谷歌发布网络安全模型Gemini Titanium
+来源：TechCrunch
 
-12. 谷歌付10亿美元达成和解
-来源：路透社
-
-13. Anthropic洽谈170亿美元融资
-来源：路透社
-
-14. OpenAI推语音操控电脑工具
+12. 美四州起诉OpenAI等前沿AI公司
 来源：The Verge
 
-15. 谷歌发布网络安全防御模型
-来源：谷歌官方博客
+13. OpenAI融资遇阻估值降至1.25万亿
+来源：财富
 
-16. 三星德州投资升至1330亿美元
-来源：CNBC
-
-17. Anthropic与Arm合作
-来源：Anthropic官方
-
-18. Goodfire完成两亿美元融资
-来源：AI Weekly
-
-19. Replit收购编码工具Cline
-来源：AI Weekly
-
-20. 特斯拉申请加州无人驾驶许可
+14. Anthropic洽谈170亿美元融资
 来源：路透社
 
-【GitHub热门项目】21-30
+15. OpenAI自研芯片能效达英伟达17倍
+来源：SemiAnalysis
 
-21. Decepticon 红队黑客智能体
-来源：GitHub Trending
-说明：自主渗透测试，助安全团队找漏洞
-今日新增星标：2615
-https://github.com/BitterSecurity/Decepticon
+16. 谷歌推出首个全双工语音模型
+来源：谷歌官方
 
-22. hyperframes 开源AI视频编辑器
-来源：GitHub Trending
-说明：写HTML渲染成视频，可用Claude驱动
-今日新增星标：2126
-https://github.com/heygen-com/hyperframes
+17. Meta发布30秒有声视频生成模型
+来源：华尔街见闻
 
-23. skills 工程师实用技能集
-来源：GitHub Trending
-说明：整理日常开发技能配置便于复用
-今日新增星标：1313
-https://github.com/mattpocock/skills
+18. 美民主党公布AI权利法案框架
+来源：财联社
 
-24. horizon 用Rust重写我的世界
-来源：GitHub Trending
-说明：Rust打造高性能游戏客户端
-今日新增星标：1040
-https://github.com/horizon-rust/horizon
+19. Anthropic预测明年AI节奏快十倍
+来源：华尔街见闻
 
-25. claude-code-best-practice
-来源：GitHub Trending
-说明：从氛围编程到智能体工程实践
-今日新增星标：899
-https://github.com/shanraisshan/claude-code-best-practice
+20. SpaceX与博通合研AI芯片
+来源：路透社
 
-26. rusty-teams Teams原生客户端
-来源：GitHub Trending
-说明：Rust编写，启动快占用低
-今日新增星标：830
-https://github.com/danieldaeschle/rusty-teams
+【GitHub热门】21-30
 
-27. plugins OpenAI官方插件项目
+21. affaan-m 的 ECC
 来源：GitHub Trending
-说明：让ChatGPT连接外部服务
-今日新增星标：621
-https://github.com/openai/plugins
+简介：编程智能体的性能优化系统，含技能、记忆与安全审查。
+今日新增星标：1.61万
+https://github.com/affaan-m/ECC
 
-28. passenger 开源集成开发环境
+22. pingdotgg 的 t3code
 来源：GitHub Trending
-说明：跨平台，内置调试与代码分析
-今日新增星标：521
-https://github.com/Zaneris/passenger
+简介：从电脑或手机远程管理编码智能体的控制平面。
+今日新增星标：6500
+https://github.com/pingdotgg/t3code
 
-29. production-agentic-rag-course
+23. elementalsouls 的 Claude-BugHunter
 来源：GitHub Trending
-说明：生产级智能体检索增强生成课程
-今日新增星标：170
-https://github.com/jamwithai/production-agentic-rag-course
+简介：面向Claude Code的漏洞挖掘技能包，含85项技能。
+今日新增星标：6000
+https://github.com/elementalsouls/Claude-BugHunter
 
-30. fiber Go语言网页框架
+24. walidboulanouar 的 freefall
 来源：GitHub Trending
-说明：受Express启发，高性能简洁
-今日新增星标：124
-https://github.com/gofiber/fiber
+简介：开源版Skydive，在Mac上用语音加屏幕操控电脑。
+今日新增星标：4500
+https://github.com/walidboulanouar/freefall
+
+25. Graphify-Labs 的 graphify
+来源：GitHub Trending
+简介：把代码库和文档转成可查询的知识图谱。
+今日新增星标：4200
+https://github.com/Graphify-Labs/graphify
+
+26. BaaRai 的 ARTEX
+来源：GitHub Trending
+简介：自托管的AI自主渗透测试系统，给出带证据发现。
+今日新增星标：3900
+https://github.com/BaaRai/ARTEX
+
+27. DietrichGebert 的 ponytail
+来源：GitHub Trending
+简介：让编程智能体优先复用现有代码，减少冗余。
+今日新增星标：3700
+https://github.com/DietrichGebert/ponytail
+
+28. kajisho5 的 ffmpeg-skill
+来源：GitHub Trending
+简介：为编程智能体提供本地视频编辑，含42个工具。
+今日新增星标：3100
+https://github.com/kajisho5/ffmpeg-skill
+
+29. stablyai 的 orca
+来源：GitHub Trending
+简介：并行编排多个编码智能体，支持手机和远程运行。
+今日新增星标：2347
+https://github.com/stablyai/orca
+
+30. saadkamal 的 opensky
+来源：GitHub Trending
+简介：开源桌面智能体，用语音或文字控制电脑。
+今日新增星标：1200
+https://github.com/saadkamal/opensky

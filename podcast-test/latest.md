@@ -1,129 +1,118 @@
-12月18日 新闻简报
-共30条，编号与播客口播稿完全一致，从1到30。
-请按编号在播客中对照查找。
+12月19日新闻简报 · 阅读清单
+共30条，编号与口播稿一致，按编号查找详查。
 
 【时事新闻】1-10
 
-1. 中央经济工作会议定调明年经济
-来源：经济日报
-
-2. 美众议院推翻爱泼斯坦法案否决
-来源：路透社
-
-3. 海南自贸港封关一年成绩亮眼
-来源：经济日报
-
-4. 欧盟对TikTok开出19亿欧元罚单
-来源：路透社
-
-5. 美参议院质询英伟达芯片走私
-来源：路透社
-
-6. 甘肃会宁灾区首批群众入住板房
+1. 中央农村工作会议在京召开
 来源：新华社
 
-7. 英国首相拟废除上议院设参议院
+2. 李强主持国务院常务会议
+来源：新华社
+
+3. 习近平出席G20峰会后回京
+来源：央视新闻
+
+4. 中美关税休战协议进一步延期
+来源：商务部
+
+5. 日本通过新版安保三文件
 来源：路透社
 
-8. 印度煤矿爆炸死亡人数升至36人
+6. 日本央行加息至31年高位
 来源：路透社
 
-9. 台积电确认在得州投资226亿美元
+7. 美参议院通过禁中国汽车法案
 来源：路透社
 
-10. 前11月高技术制造业增长15%
-来源：人民日报
+8. 乌克兰袭击克里米亚大桥
+来源：路透社
 
-【人工智能】11-20
+9. 新增20国免签入境海南
+来源：央视新闻
 
-11. 谷歌发布网络安全模型Gemini Titanium
+10. 九部门印发人形机器人标准指南
+来源：工业和信息化部
+
+【AI资讯】11-20
+
+11. 谷歌发布Gemini Helium模型
+来源：CNBC
+
+12. 谷歌推出两款全双工语音模型
+来源：Google DeepMind
+
+13. OpenAI发布GPT-Live-1.2模型
+来源：Sift
+
+14. Physical Intelligence发布派一模型
+来源：路透社
+
+15. 谷歌发布生物医学嵌入模型
+来源：Google AI Blog
+
+16. Anthropic发布12月经济指数
+来源：Anthropic
+
+17. Mistral发布5系列预览版
+来源：Mistral AI
+
+18. 美国四州起诉OpenAI等企业
 来源：TechCrunch
 
-12. 美四州起诉OpenAI等前沿AI公司
-来源：The Verge
+19. OpenAI发布公共利益影响报告
+来源：OpenAI
 
-13. OpenAI融资遇阻估值降至1.25万亿
-来源：财富
+20. Claude推出跨应用语音输入
+来源：TechCrunch
 
-14. Anthropic洽谈170亿美元融资
-来源：路透社
+【GitHub热门项目】21-30
 
-15. OpenAI自研芯片能效达英伟达17倍
-来源：SemiAnalysis
-
-16. 谷歌推出首个全双工语音模型
-来源：谷歌官方
-
-17. Meta发布30秒有声视频生成模型
-来源：华尔街见闻
-
-18. 美民主党公布AI权利法案框架
-来源：财联社
-
-19. Anthropic预测明年AI节奏快十倍
-来源：华尔街见闻
-
-20. SpaceX与博通合研AI芯片
-来源：路透社
-
-【GitHub热门】21-30
-
-21. affaan-m 的 ECC
+21. mattpocock/skills
 来源：GitHub Trending
-简介：编程智能体的性能优化系统，含技能、记忆与安全审查。
-今日新增星标：1.61万
-https://github.com/affaan-m/ECC
+面向工程师的编码智能体技能集合，今日新增1242星。
+https://github.com/mattpocock/skills
 
-22. pingdotgg 的 t3code
+22. Leonxlnx/cinetic
 来源：GitHub Trending
-简介：从电脑或手机远程管理编码智能体的控制平面。
-今日新增星标：6500
-https://github.com/pingdotgg/t3code
+用代码生成电影级发布短片和动态设计，今日新增768星。
+https://github.com/Leonxlnx/cinetic
 
-23. elementalsouls 的 Claude-BugHunter
+23. openai/plugins
 来源：GitHub Trending
-简介：面向Claude Code的漏洞挖掘技能包，含85项技能。
-今日新增星标：6000
-https://github.com/elementalsouls/Claude-BugHunter
+OpenAI官方插件示例合集，今日新增1117星。
+https://github.com/openai/plugins
 
-24. walidboulanouar 的 freefall
+24. php/php-src
 来源：GitHub Trending
-简介：开源版Skydive，在Mac上用语音加屏幕操控电脑。
-今日新增星标：4500
-https://github.com/walidboulanouar/freefall
+PHP语言官方解释器源码仓库，今日新增41星。
+https://github.com/php/php-src
 
-25. Graphify-Labs 的 graphify
+25. google-gemini/gemini-skills
 来源：GitHub Trending
-简介：把代码库和文档转成可查询的知识图谱。
-今日新增星标：4200
-https://github.com/Graphify-Labs/graphify
+Gemini官方智能体技能库，今日新增711星。
+https://github.com/google-gemini/gemini-skills
 
-26. BaaRai 的 ARTEX
+26. commaai/openpilot
 来源：GitHub Trending
-简介：自托管的AI自主渗透测试系统，给出带证据发现。
-今日新增星标：3900
-https://github.com/BaaRai/ARTEX
+面向机器人的开源操作系统，今日新增715星。
+https://github.com/commaai/openpilot
 
-27. DietrichGebert 的 ponytail
+27. shanraisshan/claude-code-best-practice
 来源：GitHub Trending
-简介：让编程智能体优先复用现有代码，减少冗余。
-今日新增星标：3700
-https://github.com/DietrichGebert/ponytail
+Claude Code实践指南，今日新增1179星。
+https://github.com/shanraisshan/claude-code-best-practice
 
-28. kajisho5 的 ffmpeg-skill
+28. obra/superpowers
 来源：GitHub Trending
-简介：为编程智能体提供本地视频编辑，含42个工具。
-今日新增星标：3100
-https://github.com/kajisho5/ffmpeg-skill
+编码智能体技能框架与开发方法论，今日新增715星。
+https://github.com/obra/superpowers
 
-29. stablyai 的 orca
+29. unitycatalog/unitycatalog
 来源：GitHub Trending
-简介：并行编排多个编码智能体，支持手机和远程运行。
-今日新增星标：2347
-https://github.com/stablyai/orca
+开源多模态数据与AI资产目录，今日新增112星。
+https://github.com/unitycatalog/unitycatalog
 
-30. saadkamal 的 opensky
+30. fastrepl/anarlog
 来源：GitHub Trending
-简介：开源桌面智能体，用语音或文字控制电脑。
-今日新增星标：1200
-https://github.com/saadkamal/opensky
+本地优先的AI会议笔记工具，今日新增16星。
+https://github.com/fastrepl/anarlog

@@ -1,138 +1,119 @@
-12月20日新闻简报 · 阅读清单
-共30条，编号与口播稿一致，按编号查找详查。
+12月21日 每日早报阅读清单
+共30条，编号与口播稿一致
+按编号查找，可对照音频收听
 
 【时事新闻】1-10
 
-1. 世界人工智能合作组织理事会在沪举行首次全体会议
-来源：新华社
+1. 中央经济工作会议定调明年经济
+来源：新华社、中国日报
 
-2. 商务部继续对美韩欧三元乙丙橡胶征收反倾销税
-来源：商务部
+2. 对美韩欧三元乙丙橡胶续征反倾销税五年
+来源：商务部、央视新闻
 
-3. 法国多地爆发新一轮抗议，数百人被捕
-来源：路透社
-
-4. 美情报指俄罗斯策划塞尔维亚炸药厂爆炸
-来源：纽约时报
-
-5. 胡塞袭击沙特电站，并威胁吉达港等红海港口
+3. 世界人工智能合作组织在沪实体化运行
 来源：央视新闻
 
-6. 以色列特拉维夫再爆反政府示威
-来源：路透社
-
-7. 印度煤矿爆炸死亡人数升至50人
-来源：路透社
-
-8. 2027年考研开考，报名人数347万
+4. 四部门约谈哈尔滨市政府
 来源：央视新闻
 
-9. 今年国内游戏市场收入达3714.19亿元
-来源：新华社
+5. C919开通上海浦东至澳门航线
+来源：央视新闻
 
-10. 我国成功发射遥感五十号05星
-来源：新华社
+6. 分娩镇痛全面纳入医保
+来源：央视新闻、国家医保局
+
+7. 乌军再袭克里米亚大桥交通中断
+来源：央视新闻
+
+8. 美国国防授权法案参议院未通过
+来源：路透社
+
+9. 法国圣诞前反政府抗议数百人被捕
+来源：路透社
+
+10. 真主党在贝鲁特举行最大规模集会
+来源：路透社
 
 【AI资讯】11-20
 
-11. Anthropic限制Claude用户做预训练研究
-来源：TechCrunch
+11. Anthropic开放Claude生物学猜想
+来源：The Verge
 
-12. Anthropic开源Rattle编程语言
-来源：Anthropic
+12. OpenAI发布GPT-Live-1.2全双工视频模型
+来源：OpenAI
 
-13. OpenAI推出Skydive，语音操控电脑
-来源：TechCrunch
+13. 谷歌发布轻量模型Gemini Helium
+来源：Ars Technica
 
-14. Meta开源Muse Glimmer 1.5模型
-来源：Meta
-
-15. Thinking Machines开放实时模型限量预览
-来源：TechCrunch
-
-16. 谷歌DeepMind可解释性负责人宣布离职
-来源：WIRED
-
-17. FAA吹哨人：AI空管工具SMART令人困惑
-来源：TechCrunch
-
-18. Databricks融资40亿美元，估值2360亿
-来源：路透社
-
-19. Anthropic市值突破2万亿美元
+14. Anthropic市值首破两万亿美元
 来源：CNBC
 
-20. OpenAI新设岗位对接散户，备战IPO
+15. 美国四州起诉多家AI公司
+来源：TechCrunch
+
+16. 美商务部47家实体列入出口管制清单
 来源：CNBC
+
+17. Anthropic限制Claude用于预训练研究
+来源：The Decoder
+
+18. Skydive实时电脑操作登陆Windows
+来源：The Verge
+
+19. Mistral发布开源模型Nano和Flash
+来源：TechCrunch
+
+20. Thinking Machines推出Inkling实时模型
+来源：The Latent Daily
 
 【GitHub热门项目】21-30
 
-21. walidboulanouar/freefall
-来源：GitHub Trending
-语音加屏幕操控电脑的智能体。
-OpenAI Skydive 的开源替代。
-今日新增 4731 星。
-https://github.com/walidboulanouar/freefall
+21. Leonxlnx 的 cinetic
+用代码生成电影级开场影片和动态设计
+今日新增星标：1368
+https://github.com/Leonxlnx/cinetic
 
-22. stablyai/orca
-来源：GitHub Trending
-用自己的订阅同时跑一群编程助手。
-每个助手有独立工作区，可对比差异。
-今日新增 2587 星。
-https://github.com/stablyai/orca
+22. google 的 GNM
+参数化人体模型与感知系统开源生态
+今日新增星标：1241
+https://github.com/google/GNM
 
-23. ccch1mneyyy/dsh-Go
-来源：GitHub Trending
-DeepSeek Harness 的安卓客户端。
-免 root 本机运行，也能遥控电脑。
-今日新增 2038 星。
-https://github.com/ccch1mneyyy/dsh-Go
+23. immich-app 的 immich
+高性能自托管照片和视频管理方案
+今日新增星标：684
+https://github.com/immich-app/immich
 
-24. Ray-lea/Argus
-来源：GitHub Trending
-用 Rust 写的 Windows 任务管理器。
-可回溯历史，查文件占用和端口。
-今日新增 1729 星。
-https://github.com/Ray-lea/Argus
+24. debpalash 的 VoiceStudio
+开源本地语音工具，支持克隆配音转写
+今日新增星标：656
+https://github.com/debpalash/VoiceStudio
 
-25. Koimsurai/Arke
-来源：GitHub Trending
-用 Rust 写的 Windows 文件资源管理器。
-主打快速、好看，打开无需等待。
-今日新增 1136 星。
-https://github.com/Koimsurai/Arke
+25. sickn33 的 agentic-awesome-skills
+三千八百多个可复用AI智能体技能
+今日新增星标：613
+https://github.com/sickn33/agentic-awesome-skills
 
-26. PopostAI/popost
-来源：GitHub Trending
-把爆款视频图文链接变成可编辑项目。
-支持 200 多种模板、20 多种智能体。
-今日新增 1089 星。
-https://github.com/PopostAI/popost
+26. fastrepl 的 anarlog
+开源本地优先的AI会议记事本
+今日新增星标：532
+https://github.com/fastrepl/anarlog
 
-27. morluto/rea
-来源：GitHub Trending
-逆向工程工具，可从行为逆向到二进制文件。
-帮你理解和改造软件。
-今日新增 1061 星。
-https://github.com/morluto/rea
+27. openhackai 的 OpenHack
+开源自动化渗透测试框架
+今日新增星标：512
+https://github.com/openhackai/OpenHack
 
-28. BaaRai/ARTEX
-来源：GitHub Trending
-自托管、不绑定模型的自主渗透测试系统。
-所有发现都带证据，社区接续维护。
-今日新增 1043 星。
-https://github.com/BaaRai/ARTEX
+28. HiveForensics-AI 的 knolo-core
+让AI智能体共享并验证知识的框架
+今日新增星标：326
+https://github.com/HiveForensics-AI/knolo-core
 
-29. wrong-nebula/sculta
-来源：GitHub Trending
-1.2MB 纯 Rust 写的 3D 建模引擎。
-面向 AI 智能体，支持 B-rep 和 MCP。
-今日新增 1012 星。
-https://github.com/wrong-nebula/sculta
+29. antirez 的 ds4
+DeepSeek 4本地推理引擎，多显卡支持
+今日新增星标：202
+https://github.com/antirez/ds4
 
-30. LewisOrton/tailremote
-来源：GitHub Trending
-最快的远程桌面，宿主机仅 0.5MB。
-走 Tailscale 或局域网，延迟极低。
-今日新增 993 星。
-https://github.com/LewisOrton/tailremote
+30. SnailSploit 的 Claude-Red
+面向Claude的攻击性安全技能库
+今日新增星标：191
+https://github.com/SnailSploit/Claude-Red

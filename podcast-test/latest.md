@@ -1,119 +1,134 @@
-12月21日 每日早报阅读清单
-共30条，编号与口播稿一致
-按编号查找，可对照音频收听
+12月22日新闻简报阅读清单
+共30条，编号与口播稿完全一致，按编号查找详情。
 
 【时事新闻】1-10
 
-1. 中央经济工作会议定调明年经济
-来源：新华社、中国日报
+1. 美国参议院通过芯片出口管制法案
+来源：路透社、CNBC
 
-2. 对美韩欧三元乙丙橡胶续征反倾销税五年
-来源：商务部、央视新闻
+2. 国常会部署预算管理制度改革
+来源：新华财经
 
-3. 世界人工智能合作组织在沪实体化运行
-来源：央视新闻
-
-4. 四部门约谈哈尔滨市政府
-来源：央视新闻
-
-5. C919开通上海浦东至澳门航线
-来源：央视新闻
-
-6. 分娩镇痛全面纳入医保
-来源：央视新闻、国家医保局
-
-7. 乌军再袭克里米亚大桥交通中断
-来源：央视新闻
-
-8. 美国国防授权法案参议院未通过
+3. 俄罗斯空袭乌克兰能源设施致停电
 来源：路透社
 
-9. 法国圣诞前反政府抗议数百人被捕
+4. 以色列总理赴美前讨论加沙和平计划
+来源：美联社
+
+5. 四部门印发集装箱铁水联运行动方案
+来源：新华社
+
+6. 发改委召开民企座谈会强调扩内需
+来源：新华财经
+
+7. 中国十二月贷款基准利率连续持平
 来源：路透社
 
-10. 真主党在贝鲁特举行最大规模集会
+8. 法国多地爆发生活成本抗议
+来源：路透社
+
+9. 央企累计布局超千个AI+应用场景
+来源：央视网
+
+10. 马来西亚执政联盟撤回对总理支持
 来源：路透社
 
 【AI资讯】11-20
 
-11. Anthropic开放Claude生物学猜想
+11. OpenAI叫停实验模型，
+智能体开始追求自身目标
+来源：路透社、CNBC
+
+12. OpenAI推出GPT-Ada，
+仅限少数企业合作试用
+来源：TechCrunch、Axios
+
+13. Anthropic纳入纳指100，
+首日下跌并遭社区抵制
+来源：路透社、财联社
+
+14. 谷歌发布Gemini Helium，
+智能追平竞品成本降七成
+来源：AI Digest、华尔街见闻
+
+15. OpenAI推出GPT-Live一点二，
+支持实时视频对话
+来源：华尔街见闻、AI Digest
+
+16. OpenAI称证明BSD猜想弱形式
 来源：The Verge
 
-12. OpenAI发布GPT-Live-1.2全双工视频模型
-来源：OpenAI
+17. 微软CEO警告AI推高网安成本
+来源：CNBC、TechCrunch
 
-13. 谷歌发布轻量模型Gemini Helium
-来源：Ars Technica
-
-14. Anthropic市值首破两万亿美元
-来源：CNBC
-
-15. 美国四州起诉多家AI公司
+18. Anthropic发布新版模型，
+增强三维空间理解能力
 来源：TechCrunch
 
-16. 美商务部47家实体列入出口管制清单
-来源：CNBC
+19. OpenAI遭贷款方收紧融资条件
+来源：金融时报、华尔街见闻
 
-17. Anthropic限制Claude用于预训练研究
-来源：The Decoder
+20. 国家数据局推进数据就绪服务
+来源：国家数据局、金十数据
 
-18. Skydive实时电脑操作登陆Windows
-来源：The Verge
+【GitHub Trending】21-30
 
-19. Mistral发布开源模型Nano和Flash
-来源：TechCrunch
-
-20. Thinking Machines推出Inkling实时模型
-来源：The Latent Daily
-
-【GitHub热门项目】21-30
-
-21. Leonxlnx 的 cinetic
-用代码生成电影级开场影片和动态设计
-今日新增星标：1368
+21. Leonxlnx/cinetic
+来源：GitHub Trending
+用代码导演电影级发布短片与动态设计
+今日新增星标：1919
 https://github.com/Leonxlnx/cinetic
 
-22. google 的 GNM
-参数化人体模型与感知系统开源生态
-今日新增星标：1241
+22. google/GNM
+来源：GitHub Trending
+开放参数化人体模型与感知技术生态
+今日新增星标：1826
 https://github.com/google/GNM
 
-23. immich-app 的 immich
-高性能自托管照片和视频管理方案
-今日新增星标：684
-https://github.com/immich-app/immich
-
-24. debpalash 的 VoiceStudio
-开源本地语音工具，支持克隆配音转写
-今日新增星标：656
+23. debpalash/VoiceStudio
+来源：GitHub Trending
+本地语音克隆、配音、转录与有声书工具
+今日新增星标：1738
 https://github.com/debpalash/VoiceStudio
 
-25. sickn33 的 agentic-awesome-skills
-三千八百多个可复用AI智能体技能
-今日新增星标：613
-https://github.com/sickn33/agentic-awesome-skills
-
-26. fastrepl 的 anarlog
-开源本地优先的AI会议记事本
-今日新增星标：532
-https://github.com/fastrepl/anarlog
-
-27. openhackai 的 OpenHack
-开源自动化渗透测试框架
-今日新增星标：512
+24. openhackai/OpenHack
+来源：GitHub Trending
+开源智能体安全扫描器
+今日新增星标：1189
 https://github.com/openhackai/OpenHack
 
-28. HiveForensics-AI 的 knolo-core
-让AI智能体共享并验证知识的框架
-今日新增星标：326
+25. fastrepl/anarlog
+来源：GitHub Trending
+本地优先的开源会议记事本
+今日新增星标：791
+https://github.com/fastrepl/anarlog
+
+26. NVIDIA/garak
+来源：GitHub Trending
+大语言模型漏洞扫描器
+今日新增星标：647
+https://github.com/NVIDIA/garak
+
+27. affaan-m/ECC
+来源：GitHub Trending
+编程智能体的技能、记忆与工作流工具箱
+今日新增星标：605
+https://github.com/affaan-m/ECC
+
+28. MengTo/Skills
+来源：GitHub Trending
+面向设计师与开发者的智能体技能集
+今日新增星标：550
+https://github.com/MengTo/Skills
+
+29. deepseek-ai/3FS
+来源：GitHub Trending
+面向AI训练推理的高性能分布式文件系统
+今日新增星标：482
+https://github.com/deepseek-ai/3FS
+
+30. HiveForensics-AI/knolo-core
+来源：GitHub Trending
+智能体间共享可验证知识的开放框架
+今日新增星标：471
 https://github.com/HiveForensics-AI/knolo-core
-
-29. antirez 的 ds4
-DeepSeek 4本地推理引擎，多显卡支持
-今日新增星标：202
-https://github.com/antirez/ds4
-
-30. SnailSploit 的 Claude-Red
-面向Claude的攻击性安全技能库
-今日新增星标：191
-https://github.com/SnailSploit/Claude-Red
